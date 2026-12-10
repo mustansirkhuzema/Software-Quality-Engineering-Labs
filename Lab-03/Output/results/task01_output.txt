@@ -1,0 +1,5 @@
+﻿First Name: Mustansir
+Last Name: Khuzema
+Email: mustansirkhuzema@example.com
+Gender (Male) selected: True
+Mobile Number: 0307213656
